@@ -130,7 +130,7 @@ export default function Home() {
                   <>{error?.kind === "request" ? "Повторить запрос" : "Подвести итоги"} <ArrowRight size={18} aria-hidden="true" /></>
                 )}
               </button>
-              <p className="privacy-note"><Info size={15} aria-hidden="true" /> Текст передаётся в OpenAI для обработки.</p>
+              <p className="privacy-note"><Info size={15} aria-hidden="true" /> Текст передаётся в Groq для обработки.</p>
             </div>
           </form>
 
